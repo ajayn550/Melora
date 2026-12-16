@@ -36,3 +36,17 @@ Open `http://localhost:5173/`.
 - **Buyer:** `buyer@melora.demo`
 - **Seller:** `seller@melora.demo` (Clay & Copper Studio)
 - **Admin:** `admin@melora.demo`
+
+server->.env
+PORT=5000
+MONGO_URI=mongodb://127.0.0.1:27017/melora
+JWT_SECRET=melora_local_dev_secret_change_for_production_2026
+JWT_EXPIRES_IN=7d
+CLIENT_URL=http://localhost:5173
+
+
+
+.env
+VITE_API_BASE_URL=http://localhost:5000/api
+VITE_SOCKET_URL=http://localhost:5000
+VITE_APP_NAME=MELORA
