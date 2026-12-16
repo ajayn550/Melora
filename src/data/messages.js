@@ -1,0 +1,56 @@
+export const INITIAL_CONVERSATIONS = [
+  {
+    id: 'conv-1',
+    buyerId: 'user-buyer-1',
+    buyerName: 'Aarav Sharma',
+    sellerId: 'seller-1',
+    sellerName: 'Ananya Nair',
+    businessName: 'Clay & Copper Studio',
+    unreadByBuyer: 1,
+    unreadBySeller: 0,
+    updatedAt: '2026-12-13T18:10:00Z',
+    messages: [
+      {
+        id: 'msg-1',
+        senderRole: 'buyer',
+        senderName: 'Aarav Sharma',
+        text: 'Hi Ananya! Can the terracotta arch earrings be customized in sage green for our club kits?',
+        timestamp: '2026-12-12T10:15:00Z',
+      },
+      {
+        id: 'msg-2',
+        senderRole: 'seller',
+        senderName: 'Ananya Nair',
+        text: 'Hi Aarav! Yes, definitely. I sent a quote on your Custom Request REQ-501—6 pairs will take 5 days.',
+        timestamp: '2026-12-13T18:10:00Z',
+      },
+    ],
+  },
+  {
+    id: 'conv-2',
+    buyerId: 'user-buyer-1',
+    buyerName: 'Aarav Sharma',
+    sellerId: 'seller-2',
+    sellerName: 'Meera Kulkarni',
+    businessName: 'Warm Stitch Collective',
+    unreadByBuyer: 0,
+    unreadBySeller: 1,
+    updatedAt: '2026-12-10T12:40:00Z',
+    messages: [
+      {
+        id: 'msg-3',
+        senderRole: 'seller',
+        senderName: 'Meera Kulkarni',
+        text: 'Your Oatmeal Crochet Tote has been packed and handed over at the campus gate!',
+        timestamp: '2026-12-10T12:30:00Z',
+      },
+      {
+        id: 'msg-4',
+        senderRole: 'buyer',
+        senderName: 'Aarav Sharma',
+        text: 'Thank you so much! The stitching quality is amazing.',
+        timestamp: '2026-12-10T12:40:00Z',
+      },
+    ],
+  },
+];

@@ -1,0 +1,46 @@
+export const INITIAL_CUSTOM_REQUESTS = [
+  {
+    id: 'REQ-501',
+    buyerId: 'user-buyer-1',
+    buyerName: 'Aarav Sharma',
+    sellerId: 'seller-1',
+    sellerName: 'Clay & Copper Studio',
+    productId: 'prod-101',
+    productName: 'Terracotta Arch Polymer Earrings',
+    title: 'Pastel Sage & Gold Fest Set (6 Pairs)',
+    designDescription:
+      'Need 6 matching pairs of lightweight arch earrings in sage green, warm cream, and gold flakes for our college cultural club welcome kits.',
+    quantity: 6,
+    budget: 2400,
+    preferredDate: '2026-12-22',
+    referenceImage: '/images/cat-jewellery.jpg',
+    status: 'Quoted',
+    sellerProposal: {
+      proposedPrice: 2350,
+      estimatedDays: '5 days',
+      responseNote:
+        'I can craft all 6 pairs in sage + cream with individual kraft gift cards and deliver by Dec 20.',
+      respondedAt: '2026-12-12T14:20:00Z',
+    },
+    createdAt: '2026-12-11T11:00:00Z',
+  },
+  {
+    id: 'REQ-502',
+    buyerId: 'user-buyer-demo-3',
+    buyerName: 'Diya Kapoor',
+    sellerId: 'seller-1',
+    sellerName: 'Clay & Copper Studio',
+    productId: 'prod-107',
+    productName: 'Speckled Ceramic Trinket Dish Set',
+    title: 'Initial-Stamped Ring Dishes (Set of 2)',
+    designDescription:
+      'Two oval ceramic ring dishes stamped with initials "D & K" in gold rim finish for an engagement gift.',
+    quantity: 2,
+    budget: 750,
+    preferredDate: '2026-12-25',
+    referenceImage: '/images/cat-crafts.jpg',
+    status: 'Pending',
+    sellerProposal: null,
+    createdAt: '2026-12-13T16:45:00Z',
+  },
+];

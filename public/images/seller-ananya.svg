@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <rect width="120" height="120" rx="28" fill="#FAE6DE"/>
+  <circle cx="60" cy="48" r="22" fill="#C85A32" fill-opacity="0.18"/>
+  <path d="M46 44C46 36.268 52.268 30 60 30C67.732 30 74 36.268 74 44V58C74 65.732 67.732 72 60 72C52.268 72 46 65.732 46 58V44Z" stroke="#C85A32" stroke-width="3.5"/>
+  <circle cx="60" cy="48" r="5" fill="#C85A32"/>
+  <text x="60" y="100" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="700" fill="#8B361B">AN</text>
+</svg>

@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand Palette - Warm Artisan Terracotta & Cream */
+  --color-terracotta-50: #FDF5F2;
+  --color-terracotta-100: #FAE6DE;
+  --color-terracotta-200: #F4C8B8;
+  --color-terracotta-300: #E9A087;
+  --color-terracotta-400: #DC7856;
+  --color-terracotta-500: #C85A32;
+  --color-terracotta-600: #A94422;
+  --color-terracotta-700: #8B361B;
+
+  --color-cream-50: #FAF7F2;
+  --color-cream-100: #F4ECE1;
+  --color-cream-200: #EAE0D0;
+  --color-cream-300: #D8C9B4;
+
+  --color-peach-100: #FCECE5;
+  --color-peach-200: #FADCD0;
+
+  --color-charcoal-900: #24211E;
+  --color-charcoal-700: #423C36;
+  --color-charcoal-600: #5C534A;
+  --color-charcoal-400: #8B8075;
+
+  --color-sage-100: #EBF1EC;
+  --color-sage-600: #4A6B53;
+
+  /* Typography */
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+
+  /* Shadows */
+  --shadow-soft: 0 4px 20px -2px rgba(36, 33, 30, 0.06);
+  --shadow-card: 0 10px 30px -6px rgba(36, 33, 30, 0.08);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--color-cream-50);
+    color: var(--color-charcoal-900);
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.015em;
+  }
+
+  button:not(:disabled),
+  a[href] {
+    cursor: pointer;
+  }
+}

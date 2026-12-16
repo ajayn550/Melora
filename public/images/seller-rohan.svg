@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <rect width="120" height="120" rx="28" fill="#F4ECE1"/>
+  <rect x="38" y="28" width="44" height="44" rx="10" stroke="#423C36" stroke-width="3.2"/>
+  <path d="M46 62L55 48L63 57L70 44L75 62H46Z" fill="#C85A32" fill-opacity="0.75"/>
+  <circle cx="52" cy="40" r="4" fill="#DC7856"/>
+  <text x="60" y="100" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="700" fill="#24211E">RV</text>
+</svg>
